@@ -20,4 +20,15 @@ df = pd.read_csv("src/data/netflix_titles.csv")
 
 ################################################################################
 
-###Load the CSV and return a DataFrame with **only**: `title`, `type`, `release_year`, `rating`.
+### 2. Load the CSV and return a DataFrame with **only**: `title`, `type`, `release_year`, `rating`.
+
+# values_df = df[['title', 'type', 'release_year', 'rating']]
+
+# print(values_df)
+
+################################################################################
+
+### 3. Return the **first 7 rows** and **only** the columns from `director` through `country` (inclusive) using label-based selection.
+
+print(df[['director', 'cast', 'country']].head(7))
+
